@@ -1,0 +1,4 @@
+archives-check-report-*.json
+archives-check-journal-*.json
+archives-check-journal-*.plan.json
+*.tmp

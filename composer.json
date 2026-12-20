@@ -1,0 +1,13 @@
+{
+    "name": "superspeedyplugins/scalability-pro-archives-test-harness",
+    "description": "WP-CLI harness that checks Scalability Pro Archives listings match what WordPress itself returns.",
+    "type": "wp-cli-package",
+    "license": "GPL-3.0-only",
+    "homepage": "https://github.com/superspeedyplugins/scalability-pro-archives-test-harness",
+    "require": {
+        "php": ">=7.4"
+    },
+    "autoload": {
+        "files": ["archives-check.php"]
+    }
+}
